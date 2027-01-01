@@ -1,7 +1,7 @@
 {
   "version": 1,
   "total": 40,
-  "note": "开源版索引：人物画风与海报构图的来源原图不随仓库分发，参数与来源链接见各档案；单风格样卡为本项目自生成。",
+  "note": "开源版索引：人物画风与海报构图的来源原图不随仓库分发，参数与来源链接见各档案；40张样卡均为本项目按完整样卡版式自生成（主视觉+三视图/结构拆解+动作变体+表情情绪+特效材质+色板+技法拆解+场景应用）。",
   "styles": [
     {
       "name": "日系赛璐璐 · 燃向格斗",
@@ -121,7 +121,7 @@
     {
       "name": "双城手绘厚涂3D",
       "type": "character-style",
-      "path": null,
+      "path": "assets/cards/01-shuangcheng-houhui-houtu-3d.webp",
       "archive": "references/styles/mj-character-styles-02/01-shuangcheng-houhui-houtu-3d.md",
       "params": "MJ V9，--p 7mrmr1n，--s 240，--ar 3:4",
       "colors": [
@@ -143,7 +143,7 @@
     {
       "name": "克莱因蓝白插画",
       "type": "character-style",
-      "path": null,
+      "path": "assets/cards/02-kelaiyin-lanbai-chahua.webp",
       "archive": "references/styles/mj-character-styles-02/02-kelaiyin-lanbai-chahua.md",
       "params": "Niji 8，--p p1p7196，--s 220，--ar 3:4",
       "colors": [
@@ -164,7 +164,7 @@
     {
       "name": "孟菲斯几何梦核",
       "type": "character-style",
-      "path": null,
+      "path": "assets/cards/03-mengfeisi-jihe-menghe.webp",
       "archive": "references/styles/mj-character-styles-02/03-mengfeisi-jihe-menghe.md",
       "params": "Niji 8，--p q6ob3bv，--s 240，--ar 3:4",
       "colors": [
@@ -186,7 +186,7 @@
     {
       "name": "柔雾童话油彩像",
       "type": "character-style",
-      "path": null,
+      "path": "assets/cards/04-rouwu-tonghua-youcai.webp",
       "archive": "references/styles/mj-character-styles-02/04-rouwu-tonghua-youcai.md",
       "params": "MJ V9，--sref 3759533222，--sw 250，--s 250，--ar 3:4",
       "colors": [
@@ -209,7 +209,7 @@
     {
       "name": "暗黑90年代赛璐璐",
       "type": "character-style",
-      "path": null,
+      "path": "assets/cards/05-anhei-90s-sailulu.webp",
       "archive": "references/styles/mj-character-styles-02/05-anhei-90s-sailulu.md",
       "params": "MJ V9，--sref 4292182277，--sw 250，--s 250，--ar 3:4",
       "colors": [
@@ -231,7 +231,7 @@
     {
       "name": "微醺水彩彩铅像",
       "type": "character-style",
-      "path": null,
+      "path": "assets/cards/06-weixun-shuicai-caiqian.webp",
       "archive": "references/styles/mj-character-styles-02/06-weixun-shuicai-caiqian.md",
       "params": "MJ V9，--sref 2756663120，--sw 350，--s 350，--ar 3:4",
       "colors": [
@@ -252,7 +252,7 @@
     {
       "name": "瓷肌软陶潮玩偶",
       "type": "character-style",
-      "path": null,
+      "path": "assets/cards/07-ciji-ruantao-chaowan.webp",
       "archive": "references/styles/mj-character-styles-02/07-ciji-ruantao-chaowan.md",
       "params": "Niji 8，--sref 302664806 1065353651，--p 4b12zpc，--s 400，--ar 3:4",
       "colors": [
@@ -274,7 +274,7 @@
     {
       "name": "美漫硬派厚涂像",
       "type": "character-style",
-      "path": null,
+      "path": "assets/cards/08-meiman-yingpai-houtu.webp",
       "archive": "references/styles/mj-character-styles-02/08-meiman-yingpai-houtu.md",
       "params": "MJ V9，--sref 1970644407，--sw 250，--s 250，--ar 3:4",
       "colors": [
@@ -296,7 +296,7 @@
     {
       "name": "清爽现代漫设图",
       "type": "character-style",
-      "path": null,
+      "path": "assets/cards/09-qingshuang-xiandai-manshe.webp",
       "archive": "references/styles/mj-character-styles-02/09-qingshuang-xiandai-manshe.md",
       "params": "MJ V9，--sref 3633824304::1 3683770044::3.5，--p z7c2z8i，--s 500，--ar 3:4",
       "colors": [
@@ -318,7 +318,7 @@
     {
       "name": "荧光霓虹月夜古风",
       "type": "character-style",
-      "path": null,
+      "path": "assets/cards/10-yingguang-nihong-yueye-gufeng.webp",
       "archive": "references/styles/mj-character-styles-02/10-yingguang-nihong-yueye-gufeng.md",
       "params": "Niji 8，--sref 1830524178 2688930422，--p kb51gek 9qy185c，--s 500，--ar 3:4",
       "colors": [
@@ -340,7 +340,7 @@
     {
       "name": "华彩民族重彩",
       "type": "character-style",
-      "path": null,
+      "path": "assets/cards/01-huacai-minzu-zhongcai.webp",
       "archive": "references/styles/mj-character-styles-03/01-huacai-minzu-zhongcai.md",
       "params": "MJ V9，--sref 2492370510，--sw 250，--s 250，--ar 3:4",
       "colors": [
@@ -362,7 +362,7 @@
     {
       "name": "千禧粉霓虹漫",
       "type": "character-style",
-      "path": null,
+      "path": "assets/cards/02-qianxi-fen-nihongman.webp",
       "archive": "references/styles/mj-character-styles-03/02-qianxi-fen-nihongman.md",
       "params": "MJ V9，--sref 946757476，--sw 250，--s 250，--ar 3:4",
       "colors": [
@@ -384,7 +384,7 @@
     {
       "name": "晴光清透半厚涂",
       "type": "character-style",
-      "path": null,
+      "path": "assets/cards/03-qingguang-qingtou-banhoutu.webp",
       "archive": "references/styles/mj-character-styles-03/03-qingguang-qingtou-banhoutu.md",
       "params": "MJ V9，--sref 1322471446，--sw 250，--s 250，--ar 3:4",
       "colors": [
@@ -406,7 +406,7 @@
     {
       "name": "柔光霓虹绒偶3D",
       "type": "character-style",
-      "path": null,
+      "path": "assets/cards/04-rouguang-nihong-rongou-3d.webp",
       "archive": "references/styles/mj-character-styles-03/04-rouguang-nihong-rongou-3d.md",
       "params": "MJ V9，--sref 27051871，--sw 250，--s 250，--ar 3:4",
       "colors": [
@@ -428,7 +428,7 @@
     {
       "name": "80年代海滨赛璐璐",
       "type": "character-style",
-      "path": null,
+      "path": "assets/cards/05-80s-haibin-sailulu.webp",
       "archive": "references/styles/mj-character-styles-03/05-80s-haibin-sailulu.md",
       "params": "MJ V9，--sref 3021193575，--sw 250，--s 250，--ar 3:4",
       "colors": [
@@ -450,7 +450,7 @@
     {
       "name": "丝绒霓虹光雕3D",
       "type": "character-style",
-      "path": null,
+      "path": "assets/cards/06-sirong-nihong-guangdiao-3d.webp",
       "archive": "references/styles/mj-character-styles-03/06-sirong-nihong-guangdiao-3d.md",
       "params": "MJ V9，--sref 4032553948，--sw 250，--s 250，--ar 3:4",
       "colors": [
@@ -472,7 +472,7 @@
     {
       "name": "朱红圆日新东方",
       "type": "character-style",
-      "path": null,
+      "path": "assets/cards/07-zhuhong-yuanri-xindongfang.webp",
       "archive": "references/styles/mj-character-styles-03/07-zhuhong-yuanri-xindongfang.md",
       "params": "MJ V9，--sref 4227768440，--sw 250，--s 250，--ar 3:4",
       "colors": [
@@ -494,7 +494,7 @@
     {
       "name": "赛博猩红全息影",
       "type": "character-style",
-      "path": null,
+      "path": "assets/cards/08-saibo-xinghong-quanxiying.webp",
       "archive": "references/styles/mj-character-styles-03/08-saibo-xinghong-quanxiying.md",
       "params": "MJ V9，--sref 2863564352，--sw 250，--s 250，--ar 3:4",
       "colors": [
@@ -516,7 +516,7 @@
     {
       "name": "晴空机能潮酷像",
       "type": "character-style",
-      "path": null,
+      "path": "assets/cards/09-qingkong-jineng-chaoku.webp",
       "archive": "references/styles/mj-character-styles-03/09-qingkong-jineng-chaoku.md",
       "params": "MJ V9，--sref 1308111581，--p lw6hh8e，--s 500，--ar 3:4",
       "colors": [
@@ -537,7 +537,7 @@
     {
       "name": "末世废土青年漫",
       "type": "character-style",
-      "path": null,
+      "path": "assets/cards/10-moshi-feitu-qingnianman.webp",
       "archive": "references/styles/mj-character-styles-03/10-moshi-feitu-qingnianman.md",
       "params": "MJ V9，--sref 3438423518，--sw 250，--s 250，--ar 3:4",
       "colors": [
@@ -559,7 +559,7 @@
     {
       "name": "张力 TENSION",
       "type": "composition",
-      "path": null,
+      "path": "assets/cards/11-zhangli.webp",
       "archive": "references/styles/poster-composition/11-zhangli.md",
       "params": "--ar 3:4 --s 300 --v 9",
       "colors": [],
@@ -576,7 +576,7 @@
     {
       "name": "破格 BREAK THE FRAME",
       "type": "composition",
-      "path": null,
+      "path": "assets/cards/12-poge.webp",
       "archive": "references/styles/poster-composition/12-poge.md",
       "params": "--ar 3:4 --s 300 --v 9",
       "colors": [],
@@ -592,7 +592,7 @@
     {
       "name": "重复 REPETITION",
       "type": "composition",
-      "path": null,
+      "path": "assets/cards/13-chongfu.webp",
       "archive": "references/styles/poster-composition/13-chongfu.md",
       "params": "--ar 3:4 --s 300 --v 9",
       "colors": [],
@@ -609,7 +609,7 @@
     {
       "name": "节奏 RHYTHM",
       "type": "composition",
-      "path": null,
+      "path": "assets/cards/14-jiezou.webp",
       "archive": "references/styles/poster-composition/14-jiezou.md",
       "params": "--ar 3:4 --s 300 --v 9",
       "colors": [],
@@ -626,7 +626,7 @@
     {
       "name": "螺旋 GOLDEN SPIRAL",
       "type": "composition",
-      "path": null,
+      "path": "assets/cards/15-luoxuan.webp",
       "archive": "references/styles/poster-composition/15-luoxuan.md",
       "params": "--ar 3:4 --s 300 --v 9",
       "colors": [],
@@ -643,7 +643,7 @@
     {
       "name": "层次 DEPTH",
       "type": "composition",
-      "path": null,
+      "path": "assets/cards/16-cengci.webp",
       "archive": "references/styles/poster-composition/16-cengci.md",
       "params": "--ar 3:4 --s 300 --v 9",
       "colors": [],
@@ -660,7 +660,7 @@
     {
       "name": "负空间 FIGURE AND GROUND",
       "type": "composition",
-      "path": null,
+      "path": "assets/cards/17-fukongjian.webp",
       "archive": "references/styles/poster-composition/17-fukongjian.md",
       "params": "--ar 3:4 --s 300 --v 9",
       "colors": [],
@@ -677,7 +677,7 @@
     {
       "name": "剪影 SILHOUETTE",
       "type": "composition",
-      "path": null,
+      "path": "assets/cards/18-jianying.webp",
       "archive": "references/styles/poster-composition/18-jianying.md",
       "params": "--ar 3:4 --s 300 --v 9",
       "colors": [],
@@ -694,7 +694,7 @@
     {
       "name": "倒影 REFLECTION",
       "type": "composition",
-      "path": null,
+      "path": "assets/cards/19-daoying.webp",
       "archive": "references/styles/poster-composition/19-daoying.md",
       "params": "--ar 3:4 --s 300 --v 9",
       "colors": [],
@@ -710,7 +710,7 @@
     {
       "name": "错视 ILLUSION",
       "type": "composition",
-      "path": null,
+      "path": "assets/cards/20-cuoshi.webp",
       "archive": "references/styles/poster-composition/20-cuoshi.md",
       "params": "--ar 3:4 --s 300 --v 9",
       "colors": [],
@@ -727,7 +727,7 @@
     {
       "name": "悬念 MYSTERY",
       "type": "composition",
-      "path": null,
+      "path": "assets/cards/49-xuannian.webp",
       "archive": "references/styles/poster-composition/49-xuannian.md",
       "params": "--ar 3:4 --s 300 --v 9",
       "colors": [],
@@ -744,7 +744,7 @@
     {
       "name": "冲突 CONFLICT",
       "type": "composition",
-      "path": null,
+      "path": "assets/cards/50-chongtu.webp",
       "archive": "references/styles/poster-composition/50-chongtu.md",
       "params": "--ar 3:4 --s 300 --v 9",
       "colors": [],
@@ -760,7 +760,7 @@
     {
       "name": "反差 CONTRAST",
       "type": "composition",
-      "path": null,
+      "path": "assets/cards/51-fancha.webp",
       "archive": "references/styles/poster-composition/51-fancha.md",
       "params": "--ar 3:4 --s 300 --v 9",
       "colors": [],
@@ -776,7 +776,7 @@
     {
       "name": "留白 SILENCE",
       "type": "composition",
-      "path": null,
+      "path": "assets/cards/52-liubai.webp",
       "archive": "references/styles/poster-composition/52-liubai.md",
       "params": "--ar 3:4 --s 300 --v 9",
       "colors": [],
