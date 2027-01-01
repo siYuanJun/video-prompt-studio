@@ -1,0 +1,72 @@
+{
+  "name": "video-prompt-studio",
+  "version": "0.15.0",
+  "display_name": "Video Prompt Studio",
+  "owner": "video-prompt-studio contributors",
+  "updated_at": "2027-01-01",
+  "status": "active",
+  "maturity_tier": "library",
+  "lifecycle_stage": "production",
+  "review_cadence": "quarterly",
+  "target_platforms": [
+    "generic",
+    "claude",
+    "openai"
+  ],
+  "factory_components": [
+    "references",
+    "evals",
+    "scripts",
+    "agents",
+    "tests",
+    "examples"
+  ],
+  "input_files": [
+    "references/prompt-factory.md",
+    "references/seam-continuity.md",
+    "references/cover-prompts.md",
+    "references/platform-notes.md",
+    "references/self-review.md",
+    "references/source-grounded-ip.md",
+    "examples/boya-30s.md",
+    "examples/chunqiu-30s-考据校正稿.md",
+    "references/series/classic-allusions.md",
+    "references/styles/handdrawn-thinwash-comedy.md",
+    "references/styles/cel-anime-battle.md",
+    "references/styles/semi-real-anime-mood.md",
+    "references/styles/historical-anthology-ink.md",
+    "references/onboarding-flow.md",
+    "references/styles/guofeng-poetry-montage.md",
+    "references/styles/documentary-cinematic-realism.md",
+    "references/content-form-ming-beauty-history.md"
+  ],
+  "output_contract": [
+    "一份 Markdown 提示词包：参数与三条决策、定妆图/关键帧提示词、主提示词、参数与常见问题",
+    "每段提示词含九件：场景、人物、动作、镜头、光影、转场、风格、声音、负面",
+    "每段首行写 `时长 N 秒。`——段长由本段内容拍数决定（不机械 5s）；所选模型 5–15s",
+    "分镜附段长表与接缝表（每条接缝：关系/手法/上段尾/下段首）；同场景接缝重复锚点；纯文生默认本镜只写开镜/收镜状态+同锚点（跨镜文字不泄漏），动作接力需参考图/首帧验证",
+    "默认封面：电影海报式 key art（与视频表达同源的主视觉 + 片名艺术字 + 片中台词副句 + 可一枚朱印；只允许这些文字；9:16 + 3:4），输出 covers/设计.md + covers/9x16.txt + covers/3x4.txt；不是视频抽帧",
+    "执行书默认含模型水印交付步：stitch_shots.py 出无水印 720p 母版 → watermark_final.py 在成片右下角叠 `<model> · AI 生成`（所选模型 为 `所选视频模型 · AI 生成`；自动读 raw/_generation-log.json；音频 copy、帧数不变；母版保留）→ `--scale-height 1080` 整条 lanczos 放大出 1080p 默认交付；prompt 内不写水印",
+    "默认交付含 1080p 与 720p：成片-原生音轨-1080p.mp4（2520×1080，整条 lanczos 放大 + 按 1080p 重绘右下角模型水印；不是原生 1080P）+ 成片-原生音轨-720p.mp4（带水印）+ 720p 母版；_watermark-log.json 两条 run（含 source/target/scaleHeight/outputSha256/framesMatch）",
+    "交付前主动自检：写包按 references/self-review.md 自问；执行书默认含 qa_gate.py（自动核段数/帧数/24fps/音轨/decode/1080p 规格与音轨、720p+1080p 水印 log+hash+右下角、封面比例/日志、接缝图）+ review/qa-report.md（自动事实 + 人工必看清单）；交付回复预先回答几段合成/1080p/水印/封面关系/一致性/接缝/未验证项",
+    "声音段分三条：对白、环境音、音效节点；一句台词不跨段，段尾留环境声；所选模型 纯文生默认一段 1 句",
+    "原著考据型 IP 模式（B 路径）：三层证据台账（[原文]/[原文待核]/[百科] URL+日期/[视觉化]/[不入片]）；不改写为原著明写、不编引文；30s 五拍按工具改写为 6×5s（名义30s；实测31.000s，严格30s需后期裁）；每镜九件+重复风格锚点；题句/黑场/旁白走后期；固定输出核对表→分镜表→每镜提示词→全局风格→执行映射",
+    "B 原著考据型：造型非日常的 IP 对象走“图片先行”：先出 ≥3 张关键图候选（画幅按项目口径，本片 21:9；图像优先豆包 Seedream）→ 用户选定 → 再定视频路线（纯文生 references 只能当美术参考，不能锁画面；要锁需参考图/首帧能力）→ s01 抽帧五项（冷调/年轮/叶脉/非写实蝉/不发光）通过 → 才批量生成 s02–s06",
+    "内容形式「美女+美景+明史」（references/content-form-ming-beauty-history.md）：固定产出选题卡/史实核查表（等级+URL+访问日期）/系列规划/秒级分镜脚本/风险合规自查/可勾选验收清单 + 提示词包（可灌块）+ prompts/sNN.txt + 执行书 + covers；女性角色必须为成年且是叙事者或行动者，禁止物化/色情化/暴露镜头与挂件化；史实分正史/权威机构/学术二手/传说/虚构演绎五级，虚构人物与对话显式标注，不得编造数据言行；提示词默认原创视觉描述，禁写第三方工作室/导演/软件/渲染器品牌名（品牌名→原创描述替换表见该档案 §14），不得照搬现代影视游戏具体造型台词配乐镜头；示例项目状态为待用户审阅，未 seal/approve 前不得生成、不得伪造 .gate 锁定",
+    "内容形式默认 A1 实景出镜讲解员版（2026-12-29 迭代，0.15.0）：成年女讲解员在真实遗址/美景/博物馆文物现场出镜讲解或演讲；分镜必须含「环境全景建立→中近景讲解→指向/走动/取物→器物遗址史料 B-roll→回到现场总结→互动收尾」景别链，每镜写景别/机位/讲解员动作与视线；演讲感动作（手势/步伐停顿/指向转身）落地，禁止站桩念稿；模型原生对白一段一句≤12 字且优先侧脸/中远景开口，长解说全部后期配音且配音段以侧影/走动/B-roll 为主；9:16 字幕安全区（底部约18%–22%避让、左右各≥8%、右侧互动栏约12%–15%屏宽、顶部账号区），发布前以平台当期模板复核，不写死像素；每个现场镜头绑定景—典对应表中的可核查史实点，禁止纯风光空镜；B-roll（文物/遗址/史料卡/古代短演绎）经验占比上限约30%–40%并在分镜统计实际比例，古代演绎无虚构历史人物台词且显式标注；封面默认讲解员现场 key art 而非古代人物摆拍；A2 古代演绎版保留为备选 B-roll，不再是默认形态"
+  ],
+  "boundaries": [
+    "不出成片、不做剪辑与配乐",
+    "不代用户调用生成工具或充值",
+    "不承诺平台未开放的能力（原生2K/4K、分辨率选项）",
+    "未实跑成片前不宣称效果已验证",
+    "提示词交付后只提醒可选跑片通道（默认为 视频生成工具），不替用户决定渠道、不自动开跑",
+    "默认模型水印不可省：只有用户明确说不要才保留母版无印版",
+    "默认交付含 1080p 成片：整条 lanczos 放大 2520×1080 + 按 1080p 重绘水印；1080p 是放大不是原生 1080P（所选模型 只出 480P/720P）；同时保留 720p 成片与母版；`qa_gate.py` 必核 1080p 规格/音轨/水印",
+    "原著考据型：未核原文不得写成 [原文]/原著明写；百科/视觉化不得冒充原著；冲突并列；未核/争议不入片；精确30.000s 当前默认链不裁（6×5s 实测31.000s）",
+    "B 原著考据型：s01 文生视频三版未过（暖橙写实蝉/冷调普通蝉/对称写实蝉）；不得继续盲抽；先定关键图，用户未选图不跑后续视频；所选视频模型 当前接入无参考图/首帧参数（纯文生）；9:16@720P 实测 720×1280，21:9@720P 实测 1456×624（1080p 放大 2520×1080，非原生）",
+    "美女+美景+明史形式：不碰民族伤痛、明清易代战事、宫廷秽史、现实政治影射与宗教戏谑；不把民间传说（如马皇后名讳“马秀英”、“大脚”）当正史陈述；不将当代景观冒充明代原貌（如明孝陵石象路石刻为后世陆续建成，当代镜头与洪武年间古代段必须时空分开）；本形式新提示词不得出现 Pixar/皮克斯/Tim Burton/Octane 等第三方品牌名（已锁定历史包不回溯修改）",
+    "A1 实景讲解拍摄合规（2026-12-29 新增）：不攀爬/不触摸/不敲击石刻文物与展柜、不翻越护栏、不进入未开放区域；遵守博物馆与景区拍摄许可、三脚架/稳定器/无人机规定，禁飞区不飞；不拍路人正脸（必要时虚化）、不摄入他人隐私与未授权商业标识；道具仅限授权图卡/仿制复制品等非文物；AI 生成的“现场风格”画面不得谎称实地实拍，真人出镜/数字人须另获肖像与平台授权；讲解员为虚构人物须在发布文案与片尾声明"
+  ],
+  "evidence_boundary": "方法来自实跑案例的流程验证与教训回填；未实跑成片前不宣称效果已验证，平台能力口径见 references/platform-notes.md 的更新日期。"
+}

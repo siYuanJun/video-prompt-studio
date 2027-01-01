@@ -1,0 +1,28 @@
+interface:
+  display_name: "Video Prompt Studio"
+  short_description: "把创意变量转成可直接粘贴的视频提示词包"
+  default_prompt: "用 $video-prompt-studio 把这个题材拆成逐镜提示词包：先定生成方式、风格路线、画幅三条决策，再按内容拍数逐段定长、列接缝表，并按九件模板出词。"
+compatibility:
+  canonical_format: "agent-skills"
+  adapter_targets:
+    - "openai"
+    - "claude"
+    - "generic"
+  activation:
+    mode: "manual"
+    paths:
+      - "SKILL.md"
+      - "references/prompt-factory.md"
+      - "references/content-form-ming-beauty-history.md"
+      - "evals/trigger_cases.json"
+  execution:
+    context: "inline"
+    shell: "bash"
+  trust:
+    source_tier: "local"
+    remote_inline_execution: "forbid"
+    remote_metadata_policy: "allow-metadata-only"
+  degradation:
+    openai: "metadata-adapter"
+    claude: "neutral-source-plus-adapter"
+    generic: "neutral-source"

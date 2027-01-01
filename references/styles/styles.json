@@ -1,0 +1,793 @@
+{
+  "version": 1,
+  "total": 40,
+  "note": "开源版索引：人物画风与海报构图的来源原图不随仓库分发，参数与来源链接见各档案；单风格样卡为本项目自生成。",
+  "styles": [
+    {
+      "name": "日系赛璐璐 · 燃向格斗",
+      "type": "single-style",
+      "path": "references/styles/cel-anime-battle.webp",
+      "archive": "references/styles/cel-anime-battle.md",
+      "params": "",
+      "colors": [],
+      "tags": [
+        "日系赛璐璐",
+        "平涂上色",
+        "速度线",
+        "透视冲刺",
+        "能量法阵",
+        "剪影逆光",
+        "高饱和蓝青红",
+        "对决"
+      ],
+      "use": "拟人化对决、技能爆发短打、架空历史/科普对战、燃向格斗短片"
+    },
+    {
+      "name": "人文纪录片电影感 · 单场景长镜头克制写实",
+      "type": "single-style",
+      "path": "references/styles/documentary-cinematic-realism.webp",
+      "archive": "references/styles/documentary-cinematic-realism.md",
+      "params": "",
+      "colors": [],
+      "tags": [
+        "纪录片电影感",
+        "低饱和大地色",
+        "胶片颗粒",
+        "逆光尘雾",
+        "空气透视",
+        "三层纵深",
+        "真实素人",
+        "长镜头克制",
+        "PzAnG 风"
+      ],
+      "use": "高原/乡土/市井人文场景、素人劳作、群体运动（羊群/人流/车流）、单场景氛围短片"
+    },
+    {
+      "name": "国风诗文群像蒙太奇 · 逐句具象化 + 朝代排比",
+      "type": "single-style",
+      "path": "references/styles/guofeng-poetry-montage.webp",
+      "archive": "references/styles/guofeng-poetry-montage.md",
+      "params": "",
+      "colors": [],
+      "tags": [
+        "国风群像",
+        "逐句具象化",
+        "朝代排比",
+        "黄金时刻逆光",
+        "丁达尔",
+        "宋体字幕逐句",
+        "女声朗诵卡句",
+        "Arvin Lab 风"
+      ],
+      "use": "经典诗文逐句具象化、朝代/人物排比抒情、田园群像生活流、巾帼/英雄人物燃向排比"
+    },
+    {
+      "name": "手绘薄涂卡通 · 荒诞喜剧",
+      "type": "single-style",
+      "path": "references/styles/handdrawn-thinwash-comedy.webp",
+      "archive": "references/styles/handdrawn-thinwash-comedy.md",
+      "params": "",
+      "colors": [],
+      "tags": [
+        "手绘卡通",
+        "薄涂",
+        "速写排线",
+        "夸张表情",
+        "形变喜剧",
+        "快切搞笑",
+        "狼狈解压"
+      ],
+      "use": "荒诞喜剧、打工人解压段子、日常通勤/生活流夸张形变短片"
+    },
+    {
+      "name": "历史人文排比合集 · 写实电影古风 + 水墨收束",
+      "type": "single-style",
+      "path": "references/styles/historical-anthology-ink.webp",
+      "archive": "references/styles/historical-anthology-ink.md",
+      "params": "",
+      "colors": [],
+      "tags": [
+        "写实电影古风",
+        "低饱和胶片颗粒",
+        "体积光丁达尔",
+        "小人物大留白",
+        "章节排比",
+        "处境配色",
+        "水墨长卷收束",
+        "黑底书法字卡"
+      ],
+      "use": "历史人物处境排比合集、古风人物群像抒情短片、由实入画的水墨收束结构"
+    },
+    {
+      "name": "偏写实日系动画 · 压抑到释放的情绪片",
+      "type": "single-style",
+      "path": "references/styles/semi-real-anime-mood.webp",
+      "archive": "references/styles/semi-real-anime-mood.md",
+      "params": "",
+      "colors": [],
+      "tags": [
+        "偏写实日系动画",
+        "手绘质感",
+        "低机位追逐",
+        "速度线",
+        "运动模糊",
+        "纸片风暴",
+        "破碎冲击",
+        "逆光剪影",
+        "两段式色调"
+      ],
+      "use": "职场/情绪反抗片、压抑→释放两段式情绪短片、追逐逃亡段、逆光剪影释放段"
+    },
+    {
+      "name": "双城手绘厚涂3D",
+      "type": "character-style",
+      "path": null,
+      "archive": "references/styles/mj-character-styles-02/01-shuangcheng-houhui-houtu-3d.md",
+      "params": "MJ V9，--p 7mrmr1n，--s 240，--ar 3:4",
+      "colors": [
+        "#1B1A15",
+        "#3D483F",
+        "#C67B44",
+        "#E3C396"
+      ],
+      "tags": [
+        "手绘厚涂",
+        "油画粉笔",
+        "雕塑切面",
+        "冷暖明暗",
+        "剧场光"
+      ],
+      "use": "暗黑史诗、强情绪人物、剧场感短片",
+      "collection": "mj-character-styles-02"
+    },
+    {
+      "name": "克莱因蓝白插画",
+      "type": "character-style",
+      "path": null,
+      "archive": "references/styles/mj-character-styles-02/02-kelaiyin-lanbai-chahua.md",
+      "params": "Niji 8，--p p1p7196，--s 220，--ar 3:4",
+      "colors": [
+        "#164BB8",
+        "#1B2335",
+        "#94A6D4",
+        "#F2F5FA"
+      ],
+      "tags": [
+        "克莱因蓝",
+        "蓝白极简",
+        "清冷日光",
+        "大面积留白"
+      ],
+      "use": "高级感、品牌感、清冷青春短片",
+      "collection": "mj-character-styles-02"
+    },
+    {
+      "name": "孟菲斯几何梦核",
+      "type": "character-style",
+      "path": null,
+      "archive": "references/styles/mj-character-styles-02/03-mengfeisi-jihe-menghe.md",
+      "params": "Niji 8，--p q6ob3bv，--s 240，--ar 3:4",
+      "colors": [
+        "#483459",
+        "#B9A3DC",
+        "#EE9EC9",
+        "#FAF8FA"
+      ],
+      "tags": [
+        "孟菲斯几何",
+        "粉紫喷枪",
+        "半调网点",
+        "纯白底",
+        "矢量插画"
+      ],
+      "use": "潮流、梦境、年轻向、时尚人物",
+      "collection": "mj-character-styles-02"
+    },
+    {
+      "name": "柔雾童话油彩像",
+      "type": "character-style",
+      "path": null,
+      "archive": "references/styles/mj-character-styles-02/04-rouwu-tonghua-youcai.md",
+      "params": "MJ V9，--sref 3759533222，--sw 250，--s 250，--ar 3:4",
+      "colors": [
+        "#554C44",
+        "#BC463E",
+        "#DCCEC5",
+        "#EAE0D4"
+      ],
+      "tags": [
+        "柔雾",
+        "古典画册",
+        "水粉油彩",
+        "亚麻",
+        "单人留白",
+        "一抹红"
+      ],
+      "use": "治愈、寓言、童话、安静抒情",
+      "collection": "mj-character-styles-02"
+    },
+    {
+      "name": "暗黑90年代赛璐璐",
+      "type": "character-style",
+      "path": null,
+      "archive": "references/styles/mj-character-styles-02/05-anhei-90s-sailulu.md",
+      "params": "MJ V9，--sref 4292182277，--sw 250，--s 250，--ar 3:4",
+      "colors": [
+        "#14171A",
+        "#3B5862",
+        "#86978E",
+        "#C64A42"
+      ],
+      "tags": [
+        "90年代OVA",
+        "赛璐璐",
+        "浓墨深影",
+        "胶片颗粒",
+        "冷青霓虹"
+      ],
+      "use": "复古动画、悬疑、雨夜叙事",
+      "collection": "mj-character-styles-02"
+    },
+    {
+      "name": "微醺水彩彩铅像",
+      "type": "character-style",
+      "path": null,
+      "archive": "references/styles/mj-character-styles-02/06-weixun-shuicai-caiqian.md",
+      "params": "MJ V9，--sref 2756663120，--sw 350，--s 350，--ar 3:4",
+      "colors": [
+        "#262523",
+        "#7D6A5C",
+        "#C66654",
+        "#E1C5B0"
+      ],
+      "tags": [
+        "水彩彩铅",
+        "微醺腮红",
+        "碎发睫毛",
+        "水彩纸纹"
+      ],
+      "use": "文艺、情感、绘本、人物特写",
+      "collection": "mj-character-styles-02"
+    },
+    {
+      "name": "瓷肌软陶潮玩偶",
+      "type": "character-style",
+      "path": null,
+      "archive": "references/styles/mj-character-styles-02/07-ciji-ruantao-chaowan.md",
+      "params": "Niji 8，--sref 302664806 1065353651，--p 4b12zpc，--s 400，--ar 3:4",
+      "colors": [
+        "#43587A",
+        "#584B47",
+        "#C8AEA4",
+        "#F9F5F2"
+      ],
+      "tags": [
+        "软陶",
+        "瓷肌",
+        "潮玩手办",
+        "双视图",
+        "纯白背景"
+      ],
+      "use": "萌系、潮玩IP、喜剧群像、定妆参考",
+      "collection": "mj-character-styles-02"
+    },
+    {
+      "name": "美漫硬派厚涂像",
+      "type": "character-style",
+      "path": null,
+      "archive": "references/styles/mj-character-styles-02/08-meiman-yingpai-houtu.md",
+      "params": "MJ V9，--sref 1970644407，--sw 250，--s 250，--ar 3:4",
+      "colors": [
+        "#282325",
+        "#63788A",
+        "#BA3A38",
+        "#C6A388"
+      ],
+      "tags": [
+        "美漫",
+        "硬派厚涂",
+        "墨线",
+        "冷暖撞色",
+        "电影级"
+      ],
+      "use": "硬派、英雄反派、动作、封面特写",
+      "collection": "mj-character-styles-02"
+    },
+    {
+      "name": "清爽现代漫设图",
+      "type": "character-style",
+      "path": null,
+      "archive": "references/styles/mj-character-styles-02/09-qingshuang-xiandai-manshe.md",
+      "params": "MJ V9，--sref 3633824304::1 3683770044::3.5，--p z7c2z8i，--s 500，--ar 3:4",
+      "colors": [
+        "#524441",
+        "#5F788C",
+        "#CF5642",
+        "#EAE5DC"
+      ],
+      "tags": [
+        "现代漫画设定",
+        "轻盈墨线",
+        "纸感",
+        "双视图",
+        "潮服色"
+      ],
+      "use": "日常、校园、轻喜剧、角色设定",
+      "collection": "mj-character-styles-02"
+    },
+    {
+      "name": "荧光霓虹月夜古风",
+      "type": "character-style",
+      "path": null,
+      "archive": "references/styles/mj-character-styles-02/10-yingguang-nihong-yueye-gufeng.md",
+      "params": "Niji 8，--sref 1830524178 2688930422，--p kb51gek 9qy185c，--s 500，--ar 3:4",
+      "colors": [
+        "#193152",
+        "#285A73",
+        "#43D6E6",
+        "#FF5B55"
+      ],
+      "tags": [
+        "荧光霓虹",
+        "月夜古风",
+        "深青圆月",
+        "诗意剪影",
+        "新东方韵"
+      ],
+      "use": "国风潮流、夜景奇幻、武侠乐姬",
+      "collection": "mj-character-styles-02"
+    },
+    {
+      "name": "华彩民族重彩",
+      "type": "character-style",
+      "path": null,
+      "archive": "references/styles/mj-character-styles-03/01-huacai-minzu-zhongcai.md",
+      "params": "MJ V9，--sref 2492370510，--sw 250，--s 250，--ar 3:4",
+      "colors": [
+        "#234A4C",
+        "#CE5944",
+        "#D8A24A",
+        "#EAD8C3"
+      ],
+      "tags": [
+        "民族重彩",
+        "银饰流苏",
+        "矿彩厚涂",
+        "雀斑",
+        "松石深青"
+      ],
+      "use": "民族风、非遗、国风盛装人物",
+      "collection": "mj-character-styles-03"
+    },
+    {
+      "name": "千禧粉霓虹漫",
+      "type": "character-style",
+      "path": null,
+      "archive": "references/styles/mj-character-styles-03/02-qianxi-fen-nihongman.md",
+      "params": "MJ V9，--sref 946757476，--sw 250，--s 250，--ar 3:4",
+      "colors": [
+        "#1B1D2E",
+        "#507EC4",
+        "#EE6998",
+        "#F3D2D8"
+      ],
+      "tags": [
+        "千禧粉",
+        "霓虹漫",
+        "挑染发丝",
+        "暗夜都市",
+        "甜酷"
+      ],
+      "use": "都市夜景、甜酷少女、千禧复古",
+      "collection": "mj-character-styles-03"
+    },
+    {
+      "name": "晴光清透半厚涂",
+      "type": "character-style",
+      "path": null,
+      "archive": "references/styles/mj-character-styles-03/03-qingguang-qingtou-banhoutu.md",
+      "params": "MJ V9，--sref 1322471446，--sw 250，--s 250，--ar 3:4",
+      "colors": [
+        "#2B6299",
+        "#5D6E62",
+        "#E8B87E",
+        "#EBF0F4"
+      ],
+      "tags": [
+        "晴光",
+        "半厚涂",
+        "清透日光",
+        "积雨云",
+        "剧场青春"
+      ],
+      "use": "青春、夏日、海岸、治愈少年感",
+      "collection": "mj-character-styles-03"
+    },
+    {
+      "name": "柔光霓虹绒偶3D",
+      "type": "character-style",
+      "path": null,
+      "archive": "references/styles/mj-character-styles-03/04-rouguang-nihong-rongou-3d.md",
+      "params": "MJ V9，--sref 27051871，--sw 250，--s 250，--ar 3:4",
+      "colors": [
+        "#14171F",
+        "#C674E8",
+        "#FF865E",
+        "#FFE7B5"
+      ],
+      "tags": [
+        "霓虹绒偶",
+        "针织绒毛",
+        "内发光",
+        "星空",
+        "粉紫辉光"
+      ],
+      "use": "萌系、治愈、潮玩、星空童话",
+      "collection": "mj-character-styles-03"
+    },
+    {
+      "name": "80年代海滨赛璐璐",
+      "type": "character-style",
+      "path": null,
+      "archive": "references/styles/mj-character-styles-03/05-80s-haibin-sailulu.md",
+      "params": "MJ V9，--sref 3021193575，--sw 250，--s 250，--ar 3:4",
+      "colors": [
+        "#23282E",
+        "#3980A3",
+        "#D84E3C",
+        "#ECE5D3"
+      ],
+      "tags": [
+        "80年代赛璐璐",
+        "海滨",
+        "蓝海",
+        "手绘复古",
+        "胶片怀旧"
+      ],
+      "use": "复古动画、夏日海滨、昭和怀旧",
+      "collection": "mj-character-styles-03"
+    },
+    {
+      "name": "丝绒霓虹光雕3D",
+      "type": "character-style",
+      "path": null,
+      "archive": "references/styles/mj-character-styles-03/06-sirong-nihong-guangdiao-3d.md",
+      "params": "MJ V9，--sref 4032553948，--sw 250，--s 250，--ar 3:4",
+      "colors": [
+        "#1F1838",
+        "#385C96",
+        "#E36675",
+        "#E59F62"
+      ],
+      "tags": [
+        "丝绒质感",
+        "霓虹光雕",
+        "蓬松织物",
+        "暗紫珊瑚",
+        "潮玩"
+      ],
+      "use": "潮玩、设计师玩具、冬日霓虹",
+      "collection": "mj-character-styles-03"
+    },
+    {
+      "name": "朱红圆日新东方",
+      "type": "character-style",
+      "path": null,
+      "archive": "references/styles/mj-character-styles-03/07-zhuhong-yuanri-xindongfang.md",
+      "params": "MJ V9，--sref 4227768440，--sw 250，--s 250，--ar 3:4",
+      "colors": [
+        "#1E2528",
+        "#3B6466",
+        "#B92924",
+        "#EAE3D2"
+      ],
+      "tags": [
+        "朱红圆日",
+        "新东方",
+        "宣纸留白",
+        "红梅",
+        "古风海报"
+      ],
+      "use": "国风海报、武侠、东方美学",
+      "collection": "mj-character-styles-03"
+    },
+    {
+      "name": "赛博猩红全息影",
+      "type": "character-style",
+      "path": null,
+      "archive": "references/styles/mj-character-styles-03/08-saibo-xinghong-quanxiying.md",
+      "params": "MJ V9，--sref 2863564352，--sw 250，--s 250，--ar 3:4",
+      "colors": [
+        "#0B0B0F",
+        "#4B1027",
+        "#FF2449",
+        "#FF9EAA"
+      ],
+      "tags": [
+        "赛博猩红",
+        "全息影",
+        "极黑虚空",
+        "激光光束",
+        "故障"
+      ],
+      "use": "科幻、赛博朋克、故障海报、特工机甲",
+      "collection": "mj-character-styles-03"
+    },
+    {
+      "name": "晴空机能潮酷像",
+      "type": "character-style",
+      "path": null,
+      "archive": "references/styles/mj-character-styles-03/09-qingkong-jineng-chaoku.md",
+      "params": "MJ V9，--sref 1308111581，--p lw6hh8e，--s 500，--ar 3:4",
+      "colors": [
+        "#3988D4",
+        "#BEE3D5",
+        "#F26863",
+        "#F2EBE5"
+      ],
+      "tags": [
+        "晴空机能",
+        "宽松未来机能",
+        "利落立绘",
+        "锋利细线"
+      ],
+      "use": "机能潮牌、街头、少年立绘",
+      "collection": "mj-character-styles-03"
+    },
+    {
+      "name": "末世废土青年漫",
+      "type": "character-style",
+      "path": null,
+      "archive": "references/styles/mj-character-styles-03/10-moshi-feitu-qingnianman.md",
+      "params": "MJ V9，--sref 3438423518，--sw 250，--s 250，--ar 3:4",
+      "colors": [
+        "#23262A",
+        "#506478",
+        "#7D6A54",
+        "#AD4833"
+      ],
+      "tags": [
+        "末世废土",
+        "粗粝墨线",
+        "机械装备",
+        "80s硬派",
+        "残阳锈红"
+      ],
+      "use": "末世废土、机车、硬派青年漫",
+      "collection": "mj-character-styles-03"
+    },
+    {
+      "name": "张力 TENSION",
+      "type": "composition",
+      "path": null,
+      "archive": "references/styles/poster-composition/11-zhangli.md",
+      "params": "--ar 3:4 --s 300 --v 9",
+      "colors": [],
+      "tags": [
+        "张力",
+        "差一点碰到",
+        "两边往中间挤",
+        "缝隙火花",
+        "最险处"
+      ],
+      "use": "对峙、决战前一瞬、悬念定格、技能将发未发",
+      "collection": "poster-composition"
+    },
+    {
+      "name": "破格 BREAK THE FRAME",
+      "type": "composition",
+      "path": null,
+      "archive": "references/styles/poster-composition/12-poge.md",
+      "params": "--ar 3:4 --s 300 --v 9",
+      "colors": [],
+      "tags": [
+        "破格",
+        "冲出画框",
+        "先立规矩",
+        "框外延伸"
+      ],
+      "use": "出场、打破规则、异世界入侵、喜剧翻车破框",
+      "collection": "poster-composition"
+    },
+    {
+      "name": "重复 REPETITION",
+      "type": "composition",
+      "path": null,
+      "archive": "references/styles/poster-composition/13-chongfu.md",
+      "params": "--ar 3:4 --s 300 --v 9",
+      "colors": [],
+      "tags": [
+        "重复",
+        "铺满",
+        "一模一样",
+        "只改一个",
+        "衬托"
+      ],
+      "use": "千军万马、众生相、主角觉醒、恐怖谷",
+      "collection": "poster-composition"
+    },
+    {
+      "name": "节奏 RHYTHM",
+      "type": "composition",
+      "path": null,
+      "archive": "references/styles/poster-composition/14-jiezou.md",
+      "params": "--ar 3:4 --s 300 --v 9",
+      "colors": [],
+      "tags": [
+        "节奏",
+        "从小到大",
+        "递进",
+        "鼓点",
+        "断在最大"
+      ],
+      "use": "连锁反应、压迫逼近、成长递进、追逐",
+      "collection": "poster-composition"
+    },
+    {
+      "name": "螺旋 GOLDEN SPIRAL",
+      "type": "composition",
+      "path": null,
+      "archive": "references/styles/poster-composition/15-luoxuan.md",
+      "params": "--ar 3:4 --s 300 --v 9",
+      "colors": [],
+      "tags": [
+        "螺旋",
+        "黄金螺旋",
+        "从外往里绕",
+        "中心终点",
+        "俯拍"
+      ],
+      "use": "俯拍全景、命运感、被困、催眠式开场",
+      "collection": "poster-composition"
+    },
+    {
+      "name": "层次 DEPTH",
+      "type": "composition",
+      "path": null,
+      "archive": "references/styles/poster-composition/16-cengci.md",
+      "params": "--ar 3:4 --s 300 --v 9",
+      "colors": [],
+      "tags": [
+        "层次",
+        "纵深",
+        "近黑远淡",
+        "大气透视",
+        "前中后景"
+      ],
+      "use": "大远景、巨物压境、史诗感、纵深追逐",
+      "collection": "poster-composition"
+    },
+    {
+      "name": "负空间 FIGURE AND GROUND",
+      "type": "composition",
+      "path": null,
+      "archive": "references/styles/poster-composition/17-fukongjian.md",
+      "params": "--ar 3:4 --s 300 --v 9",
+      "colors": [],
+      "tags": [
+        "负空间",
+        "图底反转",
+        "不画主体",
+        "空的形状",
+        "轮廓"
+      ],
+      "use": "悬念揭示、图底反转、极简海报式开场",
+      "collection": "poster-composition"
+    },
+    {
+      "name": "剪影 SILHOUETTE",
+      "type": "composition",
+      "path": null,
+      "archive": "references/styles/poster-composition/18-jianying.md",
+      "params": "--ar 3:4 --s 300 --v 9",
+      "colors": [],
+      "tags": [
+        "剪影",
+        "逆光",
+        "纯黑",
+        "大光源背景",
+        "轮廓识别"
+      ],
+      "use": "登场、史诗定格、月夜/落日、神秘感",
+      "collection": "poster-composition"
+    },
+    {
+      "name": "倒影 REFLECTION",
+      "type": "composition",
+      "path": null,
+      "archive": "references/styles/poster-composition/19-daoying.md",
+      "params": "--ar 3:4 --s 300 --v 9",
+      "colors": [],
+      "tags": [
+        "倒影",
+        "水面分割",
+        "上面简单下面说真话",
+        "反转"
+      ],
+      "use": "身份反转、内心戏、双面人、悬念揭示",
+      "collection": "poster-composition"
+    },
+    {
+      "name": "错视 ILLUSION",
+      "type": "composition",
+      "path": null,
+      "archive": "references/styles/poster-composition/20-cuoshi.md",
+      "params": "--ar 3:4 --s 300 --v 9",
+      "colors": [],
+      "tags": [
+        "错视",
+        "远看近看",
+        "双关",
+        "只靠明暗",
+        "藏故事"
+      ],
+      "use": "开场钩子、场景揭示、双关画面、复看点",
+      "collection": "poster-composition"
+    },
+    {
+      "name": "悬念 MYSTERY",
+      "type": "composition",
+      "path": null,
+      "archive": "references/styles/poster-composition/49-xuannian.md",
+      "params": "--ar 3:4 --s 300 --v 9",
+      "colors": [],
+      "tags": [
+        "悬念",
+        "只开一条缝",
+        "只露一点点",
+        "剩下全是黑",
+        "进还是跑"
+      ],
+      "use": "开场钩子、未揭示、恐怖悬疑、预告定格",
+      "collection": "poster-composition"
+    },
+    {
+      "name": "冲突 CONFLICT",
+      "type": "composition",
+      "path": null,
+      "archive": "references/styles/poster-composition/50-chongtu.md",
+      "params": "--ar 3:4 --s 300 --v 9",
+      "colors": [],
+      "tags": [
+        "冲突",
+        "两边一样强",
+        "撞在正中间",
+        "小人夹中间"
+      ],
+      "use": "双强对撞、决战爆发、势力对峙",
+      "collection": "poster-composition"
+    },
+    {
+      "name": "反差 CONTRAST",
+      "type": "composition",
+      "path": null,
+      "archive": "references/styles/poster-composition/51-fancha.md",
+      "params": "--ar 3:4 --s 300 --v 9",
+      "colors": [],
+      "tags": [
+        "反差",
+        "凶脸软动作",
+        "先给足凶相",
+        "最小的白"
+      ],
+      "use": "凶兽柔软面、强弱和解、反转揭示",
+      "collection": "poster-composition"
+    },
+    {
+      "name": "留白 SILENCE",
+      "type": "composition",
+      "path": null,
+      "archive": "references/styles/poster-composition/52-liubai.md",
+      "params": "--ar 3:4 --s 300 --v 9",
+      "colors": [],
+      "tags": [
+        "留白",
+        "大半空着",
+        "主角压到底",
+        "留一个线索"
+      ],
+      "use": "结尾离场、告别放下、极简封面、收官帧",
+      "collection": "poster-composition"
+    }
+  ]
+}
